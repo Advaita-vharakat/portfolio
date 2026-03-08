@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advaita Bajarang Vharakat — Electronics & Communication Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ===== NAV ===== -->
+<nav>
+  <a href="#" class="nav-logo">Advaita V.</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#achievements">Awards</a></li>
+    <li><a href="#certifications">Certs</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <span class="theme-icon-dark">☾</span>
+      <span class="theme-icon-light">☀</span>
+    </button>
+    <a href="#contact" class="nav-cta">Contact</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="nav-mobile-menu" id="mobileMenu">
+  <button class="nav-mobile-close" id="mobileClose">✕</button>
+  <a href="#about"          class="mobile-link">About</a>
+  <a href="#education"      class="mobile-link">Education</a>
+  <a href="#skills"         class="mobile-link">Skills</a>
+  <a href="#projects"       class="mobile-link">Projects</a>
+  <a href="#achievements"   class="mobile-link">Awards</a>
+  <a href="#certifications" class="mobile-link">Certs</a>
+  <a href="#contact"        class="mobile-link" style="color:var(--accent)">Contact →</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-photo-wrap reveal">
+      <div class="hero-photo-bg"></div>
+      <div class="hero-photo-frame">
+        <!-- ★ REPLACE with your photo -->
+        <img src="images/hero_image.jpeg" alt="Advaita Vharakat">
+        <div class="hero-photo-label">// Electronics &amp; Communication Engineer</div>
+      </div>
+      <div class="photo-badge">Available</div>
+    </div>
+    <div class="hero-text reveal">
+      <div class="hero-tag">
+        <span class="hero-tag-dot"></span>
+        Open to Opportunities
+      </div>
+      <h1>
+        <span class="name-first">Advaita</span>
+        <span class="name-last">Vharakat</span>
+      </h1>
+      <div class="hero-role">Electronics &amp; Communication Engineer</div>
+      <p class="hero-desc">
+        Engineering smart systems where hardware meets software — <br>
+        building <strong>IoT devices</strong>, <strong>embedded solutions</strong>, and <strong>scalable web platforms</strong>  <br>
+        that turn real-world data into meaningful insights.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact"  class="btn-outline">Get In Touch</a>
+        <a href="https://drive.google.com/file/d/1oTFD9Nkb-MtO_u9zQm5fwaArMhILimsf/view?usp=drive_link" target="_blank" class="btn-outline" download>Download Resume</a>
+      </div>
+      <div class="hero-stats">
+        <div><span class="stat-num" data-target="6" data-suffix="+">6+</span>
+        <span class="stat-label">Projects</span></div>
+
+        <div><span class="stat-num" data-target="3" data-suffix="+">3</span>
+        <span class="stat-label">Achievements</span></div>
+
+        <div><span class="stat-num" data-target="8" data-suffix="+">8</span>
+        <span class="stat-label">Certifications</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="section-header">
+          <div class="section-tag">01 — About Me</div>
+          <h2 class="section-title">Bridging the gap<br>between <em>hardware</em><br>&amp; software</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="about-text">
+          <p>I am an Electronics and Communication Engineering student at Lovely Professional University with a strong interest in IoT, embedded systems, and full-stack development.</p>
+
+          <p>I enjoy building complete end-to-end systems that combine hardware sensors, microcontrollers, and software dashboards. My work includes ESP32-based IoT solutions, machine learning applications, and web platforms.</p>
+
+          <p>I aim to build innovative technology solutions that solve real-world problems and continue to explore hardware-software integration.</p>
+        </div>
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <span class="hi-num">01</span>
+            <div class="hi-text"><strong>IoT development</strong>microcontrollers, sensors, real-time monitoring systems and automation solutions</div>
+          </div>
+          <div class="highlight-item">
+            <span class="hi-num">02</span>
+            <div class="hi-text"><strong>Web Development</strong>Full-stack web applications using HTML, CSS, JavaScript and SQL</div>
+          </div>
+          <div class="highlight-item">
+            <span class="hi-num">03</span>
+            <div class="hi-text"><strong>Machine Learning & Data</strong>Recommendation systems and data-driven applications using Python</div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="about-photo-stack">
+          <div class="about-photo about-photo-1">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&auto=format&fit=crop" alt="Working on hardware">
+          </div>
+          <div class="about-photo-accent"><span>&amp;</span></div>
+          <div class="about-photo about-photo-2">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=300&auto=format&fit=crop" alt="Coding">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section class="education" id="education">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">02 — Education</div>
+      <h2 class="section-title">Academic <em>Journey</em></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="edu-list">
+      <div class="edu-item reveal">
+        <div class="edu-year">2023 – present</div>
+        <div>
+          <div class="edu-degree">B.Tech — Electronics &amp; Communication Engineering</div>
+          <div class="edu-school">Lovely Professional University, Jalandhar, Punjab</div>
+          <div class="edu-detail">CGPA: 8.07</div>
+        </div>
+        <div class="edu-badge active">Current</div>
+      </div>
+      <div class="edu-item reveal">
+        <div class="edu-year">2022 - 2023</div>
+        <div>
+          <div class="edu-degree">Higher Secondary Education (PCM)</div>
+          <div class="edu-school">Jawahar Navodaya Vidyalaya, Kolhapur, Maharashtra</div>
+          <div class="edu-detail">Percentage: 86.4%</div>
+        </div>
+        <div class="edu-badge">Completed</div>
+      </div>
+      <div class="edu-item reveal">
+        <div class="edu-year">2020 – 2021</div>
+
+        <div>
+          <div class="edu-degree">Secondary Education</div>
+          <div class="edu-school">Jawahar Navodaya Vidyalaya, Kolhapur</div>
+          <div class="edu-detail">Percentage: 91.4%</div>
+        </div>
+        <div class="edu-badge">Completed</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="skills" id="skills">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">03 — Skills</div>
+      <h2 class="section-title">Tools &amp; <em>Technologies</em></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-layout reveal">
+      <div class="skills-nav">
+        <div class="skills-nav-item active" data-panel="hw"><span class="skills-nav-num">01</span> Hardware</div>
+        <div class="skills-nav-item" data-panel="sw"><span class="skills-nav-num">02</span> Software</div>
+        <div class="skills-nav-item" data-panel="tools"><span class="skills-nav-num">03</span> Design &amp; Tools</div>
+      </div>
+      <div class="skills-panels">
+        <div class="skills-panel active" id="panel-hw">
+          <div class="skills-grid">
+            <div class="skill-item hw"><div class="skill-name">Verilog HDL</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item hw"><div class="skill-name">Raspberry Pi</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div></div></div>
+            <div class="skill-item hw"><div class="skill-name">Arduino</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item hw"><div class="skill-name">ESP32</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item hw"><div class="skill-name">Sensors</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item hw"><div class="skill-name">VLSI Design</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div></div></div>
+          </div>
+        </div>
+        <div class="skills-panel" id="panel-sw">
+          <div class="skills-grid">
+            <div class="skill-item"><div class="skill-name">Python</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div></div></div>
+            <div class="skill-item"><div class="skill-name">Embedded C</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div></div></div>
+            <div class="skill-item"><div class="skill-name">C / C++</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item"><div class="skill-name">JavaScript</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item"><div class="skill-name">MongoDB</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item"><div class="skill-name">Node.js / Express</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item"><div class="skill-name">Java</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item"><div class="skill-name">Git / GitHub</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div><div class="skill-level-bar"></div></div></div>
+          </div>
+        </div>
+        <div class="skills-panel" id="panel-tools">
+          <div class="skills-grid">
+            <div class="skill-item"><div class="skill-name">MATLAB / Simulink</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item"><div class="skill-name">Proteus</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item"><div class="skill-name">Arduino IDE</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item"><div class="skill-name">Cadence Ncsim</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item"><div class="skill-name">Keil uVision</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item"><div class="skill-name">Cisco Packet Tracer</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item"><div class="skill-name">VS Code</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div><div class="skill-level-bar"></div></div></div>
+            <div class="skill-item"><div class="skill-name">Auto CAD/ Creo</div><div class="skill-level"><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar filled"></div><div class="skill-level-bar"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="projects" id="projects">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">04 — Projects</div>
+      <h2 class="section-title">Selected <em>Work</em></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="project-filters reveal">
+      <button class="pf-btn active" data-filter="all">All</button>
+      <button class="pf-btn" data-filter="hw">Hardware</button>
+      <button class="pf-btn" data-filter="sw">Software</button>
+      <button class="pf-btn" data-filter="ml">ML / AI</button>
+    </div>
+
+    <div class="project-cards">
+
+      <!-- Project 1 -->
+      <div class="project-card reveal" data-tags="hw">
+        <div class="project-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide"><img src="images/sh1.jpeg" alt="smart helmet 1"></div>
+            <div class="carousel-slide"><img src="images/sh2.jpeg" alt="smart helmet 2"></div>
+            <div class="carousel-slide"><img src="images/sh3.jpeg" alt="smart helmet 3"></div>
+          </div>
+          <button class="carousel-arrow carousel-prev">&#8249;</button>
+          <button class="carousel-arrow carousel-next">&#8250;</button>
+          <div class="carousel-controls"><div class="carousel-dot active"></div><div class="carousel-dot"></div><div class="carousel-dot"></div></div>
+          <div class="carousel-statusbar">
+            <div class="sb-left"><span class="sb-dot"></span> Smart helmet</div>
+            <div class="sb-right">BUILD PASSING ✓</div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-index-line"><span class="project-num">// 01</span><div class="project-index-bar"></div></div>
+          <div class="project-tags"><span class="project-tag hw">Hardware</span></div>
+          <div class="project-name">Smart colision detection system</div>
+          <p class="project-desc">Real-time monitoring features for riders. sensors transmit data for live monitoring. It Enhances road safety by automatically sending alerts/ notifications to authorities or family in case of emergencies.</p>
+          <div class="project-stack"><span class="stack-pill">ESP32</span><span class="stack-pill">MPU6050</span><span class="stack-pill">SW420</span><span class="stack-pill">Neo 6M</span><span class="stack-pill">Embedded C</span></div>
+        </div>
+      </div>
+
+      <!-- Project 2 reversed -->
+      <div class="project-card reverse reveal" data-tags="hw">
+        <div class="project-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide"><img src="images/em1.jpeg" alt="em"></div>
+            <div class="carousel-slide"><img src="images/em2.jpeg" alt="em 2"></div>
+            <div class="carousel-slide"><img src="images/em3.png" alt="em 3"></div>
+          </div>
+          <button class="carousel-arrow carousel-prev">&#8249;</button>
+          <button class="carousel-arrow carousel-next">&#8250;</button>
+          <div class="carousel-controls"><div class="carousel-dot active"></div><div class="carousel-dot"></div></div>
+          <div class="carousel-statusbar">
+            <div class="sb-left"><span class="sb-dot"></span>Emergency Utility Shutoff System</div>
+            <div class="sb-right">Completed ✓</div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-index-line"><span class="project-num">// 02</span><div class="project-index-bar"></div></div>
+          <div class="project-tags"><span class="project-tag hw">IOT</span><span class="project-tag sw">Embedded</span></div>
+          <div class="project-name">Emergency Utility Shutoff System</div>
+          <p class="project-desc">It senses for the leakage of combustible gases, process the data and turn off the gas regulator if the gases are detected to avoid hazardous events.
+            It also detects the fire and activates the safety mechanism by turning on the fire extinguisher. Further sends alerts to the user with description of event and state of safety mechanism.
+          </p>
+          <div class="project-stack"><span class="stack-pill">ESP32</span><span class="stack-pill">Servo motors</span><span class="stack-pill">Flame sensor</span><span class="stack-pill">gas sensor</span><span class="stack-pill">Fire extinguisher</span></div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card reveal" data-tags="sw">
+        <div class="project-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide"><img src="images/si1.jpeg" alt="si 1"></div>
+            <div class="carousel-slide"><img src="images/si2.png" alt="si 2"></div>
+            <div class="carousel-slide"><img src="images/si3.png" alt="si 3"></div>
+          </div>
+          <button class="carousel-arrow carousel-prev">&#8249;</button>
+          <button class="carousel-arrow carousel-next">&#8250;</button>
+          <div class="carousel-controls"><div class="carousel-dot active"></div><div class="carousel-dot"></div></div>
+          <div class="carousel-statusbar">
+            <div class="sb-left"><span class="sb-dot"></span>Space Invaders</div>
+            <div class="sb-right">Completed ✓</div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-index-line"><span class="project-num">// 03</span><div class="project-index-bar"></div></div>
+          <div class="project-tags"><span class="project-tag hw">Python</span><span class="project-tag sw">Gaming</span></div>
+          <div class="project-name">Space Invaders</div>
+          <p class="project-desc">It is a classic arcade-style gameplay with player-controlled shooting, enemy movement patterns, and collision detection.
+            Provides an interactive gaming experience while reinforcing concepts of game development, physics, and event-driven programming.</p>
+          <div class="project-stack"><span class="stack-pill">Python</span><span class="stack-pill">Pygame</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Advaita-vharakat/space-invaders" target="_blank" class="project-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card reverse reveal" data-tags="sw ml">
+        <div class="project-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide"><img src="images/v1.jpeg" alt="em"></div>
+            <div class="carousel-slide"><img src="images/v2.jpeg" alt="em 2"></div>
+            <div class="carousel-slide"><img src="images/v3.jpeg" alt="em 3"></div>
+          </div>
+          <button class="carousel-arrow carousel-prev">&#8249;</button>
+          <button class="carousel-arrow carousel-next">&#8250;</button>
+          <div class="carousel-controls"><div class="carousel-dot active"></div><div class="carousel-dot"></div></div>
+          <div class="carousel-statusbar">
+            <div class="sb-left"><span class="sb-dot"></span>Vioma - Take a step into space</div>
+            <div class="sb-right">Completed ✓</div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-index-line"><span class="project-num">// 04</span><div class="project-index-bar"></div></div>
+          <div class="project-tags"><span class="project-tag hw">Nasa space app challenge</span><span class="project-tag sw">web development</span></div>
+          <div class="project-name">Vioma - Take a step into space</div>
+          <p class="project-desc">A space research engine designed to make space research more interactive and insightful, Vioma aloows user to 
+            search scientific data seamlessly, creates graphical illustrations, generate summaries of complex research papers and explore an interactive 
+            storyline of space and humanity.
+          </p>
+          <div class="project-stack"><span class="stack-pill">Node.js</span><span class="stack-pill">python</span><span class="stack-pill">Web development</span><span class="stack-pill">API keys</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Advaita-vharakat/nasa" target="_blank" class="project-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card reverse reveal" data-tags="hw ml">
+        <div class="project-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide"><img src="images/b1.jpeg" alt="b"></div>
+            <div class="carousel-slide"><img src="images/b2.jpeg" alt="b 2"></div>
+          </div>
+          <button class="carousel-arrow carousel-prev">&#8249;</button>
+          <button class="carousel-arrow carousel-next">&#8250;</button>
+          <div class="carousel-controls"><div class="carousel-dot active"></div><div class="carousel-dot"></div></div>
+          <div class="carousel-statusbar">
+            <div class="sb-left"><span class="sb-dot"></span>Opti-Braille</div>
+            <div class="sb-right">Completed ✓</div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-index-line"><span class="project-num">// 05</span><div class="project-index-bar"></div></div>
+          <div class="project-tags"><span class="project-tag hw">Embedded system</span><span class="project-tag sw">IoT</span></div>
+          <div class="project-name">Opti-Braille</div>
+          <p class="project-desc">A real-time face recognition and audio output for the visualy impaired people, with a smart stick to detect the obstacle on the track 
+            and give audio output. All the hardware sensors are connected to the dashboard which is available for the caretakers.
+            It alerts the caretaker in case of any fall condition or emergency with the location details related to the person. Also the Text-to-Braille 
+            convertor which enables users to understand the text and learning platform which enables them to learn.
+          </p>
+          <div class="project-stack"><span class="stack-pill">Embedded C</span><span class="stack-pill">python</span><span class="stack-pill">Web development</span><span class="stack-pill">Raspberry Pi</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Advaita-vharakat/SIH-vision-aid" target="_blank" class="project-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="project-card reverse reveal" data-tags="sw ml">
+        <div class="project-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide"><img src="images/a1.jpeg" alt="a"></div>
+            <div class="carousel-slide"><img src="images/a2.png" alt="a 2"></div>
+            <div class="carousel-slide"><img src="images/a3.png" alt="a 3"></div>
+            <div class="carousel-slide"><img src="images/a4.jpeg" alt="a 4"></div>
+            <div class="carousel-slide"><img src="images/a5.jpeg" alt="a 5"></div>
+          </div>
+          <button class="carousel-arrow carousel-prev">&#8249;</button>
+          <button class="carousel-arrow carousel-next">&#8250;</button>
+          <div class="carousel-controls"><div class="carousel-dot active"></div><div class="carousel-dot"></div></div>
+          <div class="carousel-statusbar">
+            <div class="sb-left"><span class="sb-dot"></span>Kisaan Hub</div>
+            <div class="sb-right">Completed ✓</div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-index-line"><span class="project-num">// 06</span><div class="project-index-bar"></div></div>
+          <div class="project-tags"><span class="project-tag hw">IoT</span><span class="project-tag sw">web development</span></div>
+          <div class="project-name">Kisaan Hub</div>
+          <p class="project-desc">It provides an AI powered crop prediction by combining multiple datasets, finance manager with AI suggestions, Direct-to-consumer(DTC) marketplace, real-time IOT-based soil monitoring,
+            It Helps farmers maximize profitability with AI-driven features, and direct market access.
+          </p>
+          <div class="project-stack"><span class="stack-pill">Embedded C</span><span class="stack-pill">Web development</span><span class="stack-pill">XAMPP</span><span class="stack-pill">ESP32 with sensors</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACHIEVEMENTS ===== -->
+<section class="achievements" id="achievements">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">05 — Achievements</div>
+      <h2 class="section-title">Awards &amp; <em>Recognition</em></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="ach-featured">
+      <div class="ach-card project-card featured reveal reverse">
+        <div class="project-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide"><img src="images/nxt1.jpeg" alt="nxt"></div>
+            <div class="carousel-slide"><img src="images/nxt2.jpeg" alt="nxt 2"></div>
+          </div>
+          <button class="carousel-arrow carousel-prev">&#8249;</button>
+          <button class="carousel-arrow carousel-next">&#8250;</button>
+          <div class="carousel-controls"><div class="carousel-dot active"></div><div class="carousel-dot"></div></div>
+          <div class="carousel-statusbar">
+            <div class="sb-left"><span class="sb-dot"></span>Nxtcode Challenge</div>
+            <div class="sb-right">2024</div>
+          </div>
+        </div>
+        <div class="ach-body">
+          <div class="ach-title">Rank 33 in NXTcode Challenge</div>
+          <p class="ach-desc">Secured 33rd rank among 2,000+ participants in NXTcode debugging challenge</p>
+          <div class="ach-meta">
+            <div class="ach-icon-wrap">🏆 <span class="ach-sub">2,000+ participants</span></div>
+            <div class="ach-year">2024</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ach-card project-card featured reveal reverse">
+        <div class="project-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide"><img src="images/m1.jpeg" alt="m"></div>
+            <div class="carousel-slide"><img src="images/m2.png" alt="m 2"></div>
+          </div>
+          <button class="carousel-arrow carousel-prev">&#8249;</button>
+          <button class="carousel-arrow carousel-next">&#8250;</button>
+          <div class="carousel-controls"><div class="carousel-dot active"></div><div class="carousel-dot"></div></div>
+          <div class="carousel-statusbar">
+            <div class="sb-left"><span class="sb-dot"></span>MEDHA- medical device hackathon</div>
+            <div class="sb-right">2025</div>
+          </div>
+        </div>
+        <div class="ach-body">
+          <div class="ach-title">2nd Runner Up — MEDHA 2025 (LPU)</div>
+          <p class="ach-desc">Secured 2nd Runner up position among 60+ teams in medical device hackathon</p>
+          <div class="ach-meta">
+            <div class="ach-icon-wrap">🏆 <span class="ach-sub">60+ Teams</span></div>
+            <div class="ach-year">2025</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ach-card project-card featured reveal reverse">
+        <div class="project-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide"><img src="images/spectra1.jpeg" alt="spectra1"></div>
+            <div class="carousel-slide"><img src="images/spectra2.jpeg" alt="spectra2"></div>
+            <div class="carousel-slide"><img src="images/spectra3.jpeg" alt="spectra3"></div>
+          </div>
+          <button class="carousel-arrow carousel-prev">&#8249;</button>
+          <button class="carousel-arrow carousel-next">&#8250;</button>
+          <div class="carousel-controls"><div class="carousel-dot active"></div><div class="carousel-dot"></div></div>
+          <div class="carousel-statusbar">
+            <div class="sb-left"><span class="sb-dot"></span>Spectra - 18th Youth Festival</div>
+            <div class="sb-right">2026</div>
+          </div>
+        </div>
+        <div class="ach-body">
+          <div class="ach-title">2nd Runner Up in Creative dance category</div>
+          <p class="ach-desc">Secured 2nd Runner up position in inter school youth festival representing school of 
+            Electronics and Electrical Engineering
+          </p>
+          <div class="ach-meta">
+            <div class="ach-icon-wrap">🏆 <span class="ach-sub">15+ Teams</span></div>
+            <div class="ach-year">2026</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CERTIFICATIONS ===== -->
+<section class="certifications" id="certifications">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">06 — Certifications</div>
+      <h2 class="section-title">Credentials &amp; <em>Courses</em></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <div class="cert-img"><img src="images/c1.jpeg" alt="Cert"></div>
+        <div class="cert-body"><div class="cert-issuer">Udemy</div><div class="cert-name">Game Design and AI Masterclass</div><div class="cert-footer"><span class="cert-date">March 2024</span><span class="cert-badge">Verified</span></div></div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-img"><img src="images/c2.jpeg" alt="Cert"></div>
+        <div class="cert-body"><div class="cert-issuer">Udemy</div><div class="cert-name">Master the Theory Behind Programming</div><div class="cert-footer"><span class="cert-date">Oct 2023</span><span class="cert-badge">Verified</span></div></div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-img"><img src="images/c3.jpeg" alt="Cert"></div>
+        <div class="cert-body"><div class="cert-issuer">NXTwave</div><div class="cert-name">21 Days coding challenge</div><div class="cert-footer"><span class="cert-date">May 2024</span><span class="cert-badge">Verified</span></div></div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-img"><img src="images/c4.jpeg" alt="Cert"></div>
+        <div class="cert-body"><div class="cert-issuer">Scaler</div><div class="cert-name">Python course for beginners</div><div class="cert-footer"><span class="cert-date">Nov 2023</span><span class="cert-badge">Verified</span></div></div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-img"><img src="images/c5.jpeg" alt="Cert"></div>
+        <div class="cert-body"><div class="cert-issuer">NXTwave</div><div class="cert-name">Responsive Web Development</div><div class="cert-footer"><span class="cert-date">Oct 2024</span><span class="cert-badge">Verified</span></div></div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-img"><img src="images/c6.jpeg" alt="Cert"></div>
+        <div class="cert-body"><div class="cert-issuer">NXTwave</div><div class="cert-name">Database Management System Sourse</div><div class="cert-footer"><span class="cert-date">Aug 2025</span><span class="cert-badge">Verified</span></div></div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-img"><img src="images/c7.jpeg" alt="Cert"></div>
+        <div class="cert-body"><div class="cert-issuer">NXTwave</div><div class="cert-name">Autonomous Vehicle - Mr. Shinpei Kato, Founder &amp; CEO Tier IV</div><div class="cert-footer"><span class="cert-date">Apr 2025</span><span class="cert-badge">Verified</span></div></div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-img"><img src="images/c8.jpeg" alt="Cert"></div>
+        <div class="cert-body"><div class="cert-issuer">NASA</div><div class="cert-name">NASA space App Challenge - Galactic Problem Solver</div><div class="cert-footer"><span class="cert-date">Oct 2025</span><span class="cert-badge">Verified</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="section-inner">
+    <div class="section-header reveal">
+      <div class="section-tag">07 — Contact</div>
+      <h2 class="section-title">Get in <em>Touch</em></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <p class="contact-intro">Whether you need a hardware engineer, a software developer, or both — I'd love to hear about your project. Let's build something remarkable.</p>
+        <div class="contact-details">
+          <a href="mailto:aanya@example.com" class="contact-item">
+            <span class="ci-label">Email</span>
+            <span class="ci-value">advaita.vharakat@gmail.com</span>
+          </a>
+          <a href="tel:+911234567890" class="contact-item">
+            <span class="ci-label">Phone</span>
+            <span class="ci-value">+91 7385521106</span>
+          </a>
+          <a href="linkedin.com/in/advaita-vharakat-/" target="_blank" class="contact-item">
+            <span class="ci-label">LinkedIn</span>
+            <span class="ci-value">linkedin.com/in/advaita-vharakat-/</span>
+          </a>
+          <a href="github.com/Advaita-vharakat" target="_blank" class="contact-item">
+            <span class="ci-label">GitHub</span>
+            <span class="ci-value">github.com/Advaita-vharakat</span>
+          </a>
+          <a href="#" class="contact-item">
+            <span class="ci-label">Location</span>
+            <span class="ci-value">Punjab, India</span>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form reveal">
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" placeholder=" " id="fname">
+            <label for="fname">First Name</label>
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder=" " id="lname">
+            <label for="lname">Last Name</label>
+          </div>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder=" " id="email">
+          <label for="email">Email Address</label>
+        </div>
+        <div class="form-group">
+          <input type="text" placeholder=" " id="subject">
+          <label for="subject">Subject</label>
+        </div>
+        <div class="form-group">
+          <textarea placeholder=" " id="message"></textarea>
+          <label for="message">Message</label>
+        </div>
+        <div class="form-bottom">
+          <span class="form-note">// All fields required</span>
+          <button type="submit" class="form-submit">Send Message →</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <span>© Advaita Bajarang Vharakat — Built with precision &amp; curiosity</span>
+  <ul class="footer-social">
+    <li><a href="github.com/Advaita-vharakat" target="_blank">GitHub</a></li>
+    <li><a href="linkedin.com/in/advaita-vharakat-/" target="_blank">LinkedIn</a></li>
+    <li><a href="https://x.com/Advaita_V_175" target="_blank">Twitter</a></li>
+    <li><a href="ttps://drive.google.com/file/d/1oTFD9Nkb-MtO_u9zQm5fwaArMhILimsf/view?usp=drive_link" target="_blank">Resume ↗</a></li>
+  </ul>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
